@@ -81,7 +81,7 @@ Hi! I'm Bishnu Shrestha, a passionate web developer from Nepal with aspirations 
 - Build more complex, real-world applications
 - Contribute to open-source projects
 
-## 🤝 Let's Connect!
+## 🤝 More ways to reach me
 
 I'm always open to collaboration and learning opportunities!
 
@@ -91,7 +91,7 @@ I'm always open to collaboration and learning opportunities!
 
 ## 📝 License
 
-© 2025 Bishnu Shrestha. All rights reserved.
+© 2026 Bishnu Shrestha. All rights reserved.
 This code is for portfolio demonstration purposes only.
 Unauthorized copying or distribution is prohibited.
 
@@ -103,5 +103,3 @@ Unauthorized copying or distribution is prohibited.
 ---
 
 ⭐ **If you found my work interesting, please consider giving this repository a star!** ⭐
-
-_Last updated: December 2025_
