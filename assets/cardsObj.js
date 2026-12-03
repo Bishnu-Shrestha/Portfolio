@@ -86,8 +86,15 @@ const characters = [
 const currentYear = new Date().getFullYear();
 document.getElementById("date").textContent = currentYear;
 var loader = document.getElementById("preloader");
+const preloaderShownAt = performance.now();
 window.addEventListener("load", function () {
-  loader.style.display = "none";
+  const remainingTime = Math.max(
+    0,
+    450 - (performance.now() - preloaderShownAt),
+  );
+  window.setTimeout(function () {
+    loader.style.display = "none";
+  }, remainingTime);
 });
 
 document.addEventListener("DOMContentLoaded", () => {
